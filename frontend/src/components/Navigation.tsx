@@ -1,7 +1,7 @@
 import { Link, useLocation } from 'react-router-dom';
 import { useState } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faHome, faClipboardList, faDumbbell, faBars, faTimes } from '@fortawesome/free-solid-svg-icons';
+import { faHome, faClipboardList, faDumbbell, faBars, faTimes, faChartLine } from '@fortawesome/free-solid-svg-icons';
 
 export default function Navigation() {
     const location = useLocation();
@@ -9,15 +9,13 @@ export default function Navigation() {
 
     const isActive = (path: string) => location.pathname === path;
 
-    <Link to="/" className="...">
-        <FontAwesomeIcon icon={faDumbbell} className="text-2xl" />
-        <span className="hidden sm:inline">Fitness Tracker</span>
-    </Link>
+
 
     const navLinks = [
         { path: '/', label: <><FontAwesomeIcon icon={faHome} /> Accueil</> },
         { path: '/exercises', label: <><FontAwesomeIcon icon={faClipboardList} /> Exercices</> },
         { path: '/sessions', label: <><FontAwesomeIcon icon={faDumbbell} /> Séances</> },
+        { path: '/progression', label: <><FontAwesomeIcon icon={faChartLine} /> Progression</> },
     ];
 
     return (

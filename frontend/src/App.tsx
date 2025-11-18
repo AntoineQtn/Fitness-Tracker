@@ -4,6 +4,7 @@ import Layout from './components/Layout';
 import Home from './pages/Home';
 import ExerciseList from './pages/ExerciseList';
 import SessionList from './pages/SessionList';
+import Progression from "./pages/Progression.tsx";
 
 function App() {
     return (
@@ -14,6 +15,7 @@ function App() {
                     <Route path="/" element={<Home />} />
                     <Route path="/exercises" element={<ExerciseList />} />
                     <Route path="/sessions" element={<SessionList />} />
+                    <Route path="/progression" element={<Progression />} />
                 </Routes>
             </Layout>
         </BrowserRouter>
